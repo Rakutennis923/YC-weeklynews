@@ -26,6 +26,38 @@ window.NEWS_CALENDAR = {
    "url": "https://www.twse.com.tw/zh/trading/holiday.html"
   },
   {
+   "date": "2027-01-04",
+   "kind": "除權息",
+   "short": "00939 除息",
+   "title": "ETF 除息：00939 統一台灣高息動能",
+   "note": "配多少還沒公告",
+   "url": "https://www.twse.com.tw/zh/announcement/ex-right/twt48u.html"
+  },
+  {
+   "date": "2027-01-05",
+   "kind": "除權息",
+   "short": "聯發科除息",
+   "title": "聯發科除息",
+   "note": "每股配 24.5 元",
+   "url": "https://www.twse.com.tw/zh/announcement/ex-right/twt48u.html"
+  },
+  {
+   "date": "2027-01-06",
+   "kind": "除權息",
+   "short": "00946 除息",
+   "title": "ETF 除息：00946 群益科技高息成長",
+   "note": "配多少還沒公告",
+   "url": "https://www.twse.com.tw/zh/announcement/ex-right/twt48u.html"
+  },
+  {
+   "date": "2027-01-07",
+   "kind": "除權息",
+   "short": "00940 除息",
+   "title": "ETF 除息：00940 元大台灣價值高息",
+   "note": "配多少還沒公告",
+   "url": "https://www.twse.com.tw/zh/announcement/ex-right/twt48u.html"
+  },
+  {
    "date": "2027-01-08",
    "kind": "台股",
    "short": "台積電營收",
@@ -58,6 +90,14 @@ window.NEWS_CALENDAR = {
    "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
   },
   {
+   "date": "2027-01-13",
+   "kind": "台股",
+   "short": "南亞科法說",
+   "title": "南亞科法說會",
+   "note": "下午 3 點，說明 2026 年第四季營運",
+   "url": "https://mops.twse.com.tw/mops/"
+  },
+  {
    "date": "2027-01-14",
    "kind": "台股",
    "short": "台積電法說",
@@ -88,6 +128,14 @@ window.NEWS_CALENDAR = {
    "title": "美國 Fed 公布利率決議",
    "note": "台灣時間凌晨 3 點",
    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "date": "2027-01-29",
+   "kind": "台股",
+   "short": "中華電法說",
+   "title": "中華電信法說會",
+   "note": "下午 3 點，公布 2026 年第四季營運",
+   "url": "https://mops.twse.com.tw/mops/"
   },
   {
    "date": "2027-02-01",
@@ -211,6 +259,14 @@ window.NEWS_CALENDAR = {
    "title": "美國 2 月通膨（CPI）",
    "note": "台灣時間晚上 9 點半",
    "url": "https://www.bls.gov/schedule/2027/03_sched_list.htm"
+  },
+  {
+   "date": "2027-03-11",
+   "kind": "除權息",
+   "short": "台積電除息",
+   "title": "台積電除息",
+   "note": "每股配 9 元，4/8 發放",
+   "url": "https://www.cna.com.tw/news/afe/202611100320.aspx"
   },
   {
    "date": "2027-03-17",
